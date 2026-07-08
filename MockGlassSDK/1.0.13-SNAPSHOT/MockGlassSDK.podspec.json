@@ -1,0 +1,65 @@
+{
+  "name": "MockGlassSDK",
+  "version": "1.0.13-SNAPSHOT",
+  "summary": "Mock Glass SDK for external source verification",
+  "description": "A mock iOS static framework used to verify external source\npulling in CocoaPods integration. No sensitive content.",
+  "homepage": "https://github.com/SunnyYoung0917/MockGlassSDK",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "MockGlass": "mockglass@example.com"
+  },
+  "source": {
+    "http": "https://github.com/SunnyYoung0917/MockGlassSDK/releases/download/1.0.13-SNAPSHOT/MockGlassSDK.framework.zip"
+  },
+  "platforms": {
+    "ios": "14.0"
+  },
+  "static_framework": true,
+  "vendored_frameworks": "MockGlassSDK.framework",
+  "frameworks": [
+    "AVFoundation",
+    "AudioToolbox",
+    "CFNetwork",
+    "Contacts",
+    "CoreBluetooth",
+    "CoreGraphics",
+    "CoreMedia",
+    "CoreMotion",
+    "CoreTelephony",
+    "CoreVideo",
+    "ImageIO",
+    "MediaPlayer",
+    "MobileCoreServices",
+    "Network",
+    "Photos",
+    "Security",
+    "SystemConfiguration",
+    "UIKit",
+    "VideoToolbox"
+  ],
+  "libraries": [
+    "c++",
+    "z",
+    "resolv",
+    "sqlite3"
+  ],
+  "dependencies": {
+    "YYModel": [
+
+    ],
+    "MMKV": [
+
+    ],
+    "AlicloudUTDID": [
+
+    ]
+  },
+  "pod_target_xcconfig": {
+    "OTHER_LDFLAGS": "-ObjC"
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "-ObjC"
+  }
+}
